@@ -15,7 +15,7 @@ Switch it on and open the map. There are no settings and no keys.
 - PengVIn with mod interface 1.6 or newer, and its **VISE** mod
 - title build 1.0.2.1. On any other build it switches itself off
 
-Tested with VISE 1.2.5-pengvin.4 in 21:9 and 16:9, with the 24-hour clock. The 12-hour form should work but was not tried in the title. There is no Windows version yet.
+Tested with VISE 1.2.5-pengvin.4 in 21:9 and 16:9, with the 24-hour clock. The 12-hour form should work but was not tried in the title.
 
 ## Install
 
