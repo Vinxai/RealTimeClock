@@ -4,5 +4,5 @@ set -euo pipefail
 cd -- "$(dirname -- "$0")"
 ./build.sh
 mkdir -p build
-g++ -std=c++20 -O1 -g -Wall -Wextra -Isource/pengvin -Isource/plugin source/tests/loadtest.cpp -o build/loadtest -ldl
+g++ -std=c++20 -O1 -g -Wall -Wextra -Isource/pengvin -Isource/plugin source/tests/loadtest.cpp -o build/loadtest -ldl -pthread
 ./build/loadtest "$PWD/compiled/rtc/librtc.so"

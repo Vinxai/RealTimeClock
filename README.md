@@ -7,7 +7,7 @@ Shows your computer's time at the top right of the map screen, in the look of th
 Switch it on and open the map. There are no settings and no keys.
 
 - It has the font, size and colour of the title's clock, because the title itself draws it.
-- It follows the title's clock in showing `18:42` or `6:42 pm`.
+- It follows the title's clock in showing `18:42` or `6:42 pm`, with the title's own word for am and pm in your language.
 - It goes on while the map is open, although the title's time stands still there.
 
 ## What it needs
@@ -15,7 +15,7 @@ Switch it on and open the map. There are no settings and no keys.
 - PengVIn with mod interface 1.6 or newer, and its **VISE** mod
 - title build 1.0.2.1. On any other build it switches itself off
 
-Tested with VISE 1.2.5-pengvin.4 in 21:9 and 16:9, with the 24-hour clock. The 12-hour form should work but was not tried in the title.
+0.1.0-pengvin.2 was tested in the title with VISE 1.2.6-pengvin.2, in 21:9, with the 24-hour and the 12-hour clock in English. 16:9 was tested with 0.1.0-pengvin.1 only. Other languages were not tried in the title.
 
 ## Install
 

@@ -1,5 +1,5 @@
 name = "RTC"
-version = "0.1.0-pengvin.1"
+version = "0.1.0-pengvin.2"
 author = "Vinxai"
 description = "Real Time Clock: shows your computer's time on the map screen, opposite the title's own clock."
 library = "librtc.so"
